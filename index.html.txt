@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelius Athletics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="overlay">
+      <div class="hero-content">
+        <h1>Unleash Your Strength</h1>
+        <p>Elite HIIT & Hyrox training. Train with purpose. Perform with power.</p>
+        <a href="#classes" class="button">Book a Class</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+    <h2>About Aurelius</h2>
+    <p>We're a performance-focused gym built for results. From Hyrox conditioning to HIIT circuits, our coaches lead with purpose and energy.</p>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services">
+    <h2>What We Offer</h2>
+    <div class="service-grid">
+      <div class="service-card"><h3>HIIT Classes</h3><p>Functional, fast-paced group sessions to build strength and endurance.</p></div>
+      <div class="service-card"><h3>Hyrox Prep</h3><p>Performance-style training focused on Hyrox movement & strategy.</p></div>
+      <div class="service-card"><h3>Online Coaching</h3><p>Train anywhere with personalized programming and coaching check-ins.</p></div>
+      <div class="service-card"><h3>Nutrition & Meals</h3><p>Order performance meals made for recovery, energy, and gains.</p></div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta">
+    <h2>Start Training Today</h2>
+    <a href="#contact" class="button">Get Started</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Aurelius Athletics. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
